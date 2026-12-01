@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #050a14;
+  color: #00f0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.jarvis-container {
+  text-align: center;
+  background: rgba(0, 240, 255, 0.05);
+  border: 1px solid #00f0ff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.2);
+}
+
+.arc-reactor {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  border: 5px solid #00f0ff;
+  box-shadow: 0 0 20px #00f0ff, inset 0 0 20px #00f0ff;
+  transition: transform 0.3s ease;
+}
+
+.listening {
+  animation: pulse 1s infinite alternate;
+  border-color: #ff3b3b;
+  box-shadow: 0 0 25px #ff3b3b, inset 0 0 25px #ff3b3b;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.12); }
+}
+
+h1 {
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+}
+
+#status {
+  font-size: 0.9rem;
+  color: #8be9fd;
+  margin-bottom: 20px;
+}
+
+.chat-box {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+button {
+  background: #00f0ff;
+  color: #050a14;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffffff;
+  box-shadow: 0 0 15px #00f0ff;
+}

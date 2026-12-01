@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal JARVIS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00f0ff">
+</head>
+<body>
+  <div class="jarvis-container">
+    <div class="arc-reactor" id="reactor"></div>
+    <h1>J.A.R.V.I.S.</h1>
+    <p id="status">बटन दबाएं और कमांड दें...</p>
+    
+    <div class="chat-box">
+      <p><strong>आपने कहा:</strong> <span id="user-text">-</span></p>
+      <p><strong>JARVIS:</strong> <span id="jarvis-text">मैं तैयार हूँ।</span></p>
+    </div>
+
+    <button id="start-btn">🎤 बोलना शुरू करें</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

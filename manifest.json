@@ -1,0 +1,9 @@
+{
+  "name": "My Personal JARVIS",
+  "short_name": "JARVIS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050a14",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait"
+}
